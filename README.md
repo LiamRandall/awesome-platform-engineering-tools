@@ -400,6 +400,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [Nomad](https://github.com/hashicorp/nomad)
 - [Docker Swarm](https://docs.docker.com/engine/swarm/)
 - [Apache Mesos](https://mesos.apache.org/) - with [Marathon](https://mesosphere.github.io/marathon/)
+- [wasmCloud](https://github.com/wasmCloud/wasmCloud) - CNCF Incubating platform for running WebAssembly components on Kubernetes, in the cloud and at the edge.
 
 ## Continuous Monitoring
 

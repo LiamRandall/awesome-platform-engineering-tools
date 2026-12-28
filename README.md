@@ -401,6 +401,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [Docker Swarm](https://docs.docker.com/engine/swarm/)
 - [Apache Mesos](https://mesos.apache.org/) - with [Marathon](https://mesosphere.github.io/marathon/)
 - [CNCF wasmCloud](https://github.com/wasmCloud/wasmCloud) - CNCF Incubating multi-tenant sandbox for running WebAssembly components on Kubernetes, in the cloud and at the edge.
+- [Cosmonic Control](https://cosmonic.com/control/) - Kubernetes-native WebAssembly platform that runs sandboxed components on any cluster through custom resources, with credential brokering, workload identity, built-in ingress, autoscaling and high availability. Closed source, built with CNCF wasmCloud.
 
 ## Continuous Monitoring
 

@@ -400,6 +400,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [Nomad](https://github.com/hashicorp/nomad)
 - [Docker Swarm](https://docs.docker.com/engine/swarm/)
 - [Apache Mesos](https://mesos.apache.org/) - with [Marathon](https://mesosphere.github.io/marathon/)
+- [Cosmonic Control](https://cosmonic.com/control/) - Runs sandboxed WebAssembly workloads on any Kubernetes cluster, with credential brokering, workload identity, built-in ingress and high availability. Closed source, built with wasmCloud.
 
 ## Continuous Monitoring
 
